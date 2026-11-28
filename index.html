@@ -112,9 +112,11 @@
                                     See my
                                     <a href="./website_files/cv.pdf"><img src="./website_files/icons/paper-icon.svg" class="inline-icon"> <b>CV</b></a>
                                     (updated October 2026) and my
-                                    <a href="https://scholar.google.com/citations?hl=en&user=PuaVxhAAAAAJ"><img src="./website_files/icons/google_scholar.png" class="inline-icon"> <b>Google Scholar</b></a>
+                                    <a href="https://scholar.google.com/citations?hl=en&user=PuaVxhAAAAAJ"><img src="./website_files/icons/google_scholar.png" class="inline-icon"> <b>Google Scholar</b></a>.
                                     <br><br>
                                     You can reach out to me at <a href="mailto:talhakhan@gvsu.edu"><b>talhakhan[at]gvsu.edu</b></a>
+                                    or on
+                                    <a href="https://www.linkedin.com/in/tk13"><svg class="inline-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="#0a66c2"></rect><path fill="#fff" d="M6.2 9.5h2.6V18H6.2z M7.5 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z M10.4 9.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V18h-2.7z"></path></svg> <b>LinkedIn</b></a>.
                                 </p>
                             </div>
                         </div>
@@ -129,30 +131,27 @@
                     </div>
 
                     <style>
-                        .styled-box:nth-of-type(1n+6) {
-                            display: none;
+                        .news-scroll {
+                            max-height: 180px;
+                            overflow-y: auto;
+                            padding-right: 10px;
+                            scrollbar-width: thin;
+                            scrollbar-color: rgba(5, 158, 143, 0.45) transparent;
                         }
 
-                        .show-more-btn {
-                            background: none;
-                            border: none;
-                            color: #000000;
-                            text-decoration: underline;
-                            cursor: pointer;
-                            display: block;
-                            margin: 10px auto;
-                            text-align: center;
-                            font-weight: bold;
-                            font-size: 15px;
+                        .news-scroll::-webkit-scrollbar {
+                            width: 6px;
                         }
 
-                        .show-more-btn:hover {
-                            color: #059e8f;
+                        .news-scroll::-webkit-scrollbar-thumb {
+                            background: rgba(5, 158, 143, 0.45);
+                            border-radius: 999px;
                         }
                     </style>
 
                     <div class="news-container">
                         <h1 class="section-heading">Latest News</h1>
+                        <div class="news-scroll">
 
                         <div class="styled-box">
                             <b>Oct 2026</b>
@@ -273,24 +272,20 @@
                             <b>Apr 2022</b>
                             <span class="news-content-text">✈️ ACM CHI, New Orleans, USA</span>
                         </div>
-
-                        <button id="show-more-btn" class="show-more-btn">Show More</button>
+                        </div>
                     </div>
 
                     <script>
                         document.addEventListener('DOMContentLoaded', (event) => {
-                            function showMoreItems() {
-                                var hiddenBoxes = document.querySelectorAll('.news-container .styled-box:nth-of-type(1n+5):not(.show)');
-                                for (var i = 0; i < 4 && i < hiddenBoxes.length; i++) {
-                                    hiddenBoxes[i].style.display = 'flex';
-                                    hiddenBoxes[i].classList.add('show');
-                                }
-                                if (hiddenBoxes.length <= 4) {
-                                    document.getElementById('show-more-btn').style.display = 'none';
-                                }
+                            // Size the news box so exactly 6 items show, however they wrap
+                            const newsScroll = document.querySelector('.news-scroll');
+                            function fitNews() {
+                                const items = newsScroll.querySelectorAll('.styled-box');
+                                if (items.length <= 6) return;
+                                newsScroll.style.maxHeight = (items[6].offsetTop - newsScroll.offsetTop) + 'px';
                             }
-
-                            document.getElementById('show-more-btn').addEventListener('click', showMoreItems);
+                            fitNews();
+                            window.addEventListener('resize', fitNews);
 
                             const menuIcon = document.querySelector('.site-nav .menu-icon');
                             const siteNav = document.querySelector('.site-nav');

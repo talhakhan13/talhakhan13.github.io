@@ -321,6 +321,11 @@ a strong {
     vertical-align: middle;
 }
 
+/* Wide icons (the envelope) sit a little shorter so they don't look heavier than the square ones */
+.inline-icon-wide {
+    height: 14px;
+}
+
 .home-profile-photo {
     flex: 0 0 350px;
 }
@@ -446,14 +451,14 @@ a strong {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    padding: 4px 9px 4px 6px;
+    padding: 4px 11px 4px 8px;
     margin-top: 6px;
     margin-right: 7px; /* Space between buttons */
     margin-bottom: 5px; /* Ensure space for wrapping */
     border: 1.5px solid #059e8f;
-    border-radius: 6px;
+    border-radius: 999px; /* pill shape */
     color: #0F172A;
-    background-color: transparent;
+    background-color: rgba(5, 158, 143, 0.10);
     text-decoration: none !important;
     font-size: 0.85em;
     font-weight: 600;
@@ -461,14 +466,13 @@ a strong {
     letter-spacing: 0.04em;
     text-transform: uppercase;
     white-space: nowrap;
-    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+    transition: background-color 0.18s ease, color 0.18s ease;
 }
 
 .pub-link-button:hover {
-    background-color: rgba(5, 158, 143, 0.12);
-    color: #047f74;
+    background-color: #059e8f;
+    color: #ffffff;
     text-decoration: none !important;
-    border-color: #059e8f;
 }
 
 .pub-link-button-disabled,
@@ -546,6 +550,45 @@ a strong {
     margin-top: 0px; 
 }
 
+
+/* Research page: topic filter chips (same pill look as the link buttons) */
+.pub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 26px;
+    padding: 0 15px; /* line up with the cards and year headings below */
+}
+
+.pub-filter {
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    padding: 7px 14px;
+    border: 1.5px solid #059e8f;
+    border-radius: 999px;
+    color: #0F172A;
+    background-color: rgba(5, 158, 143, 0.10);
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.pub-filter:hover,
+.pub-filter.is-active {
+    background-color: #059e8f;
+    color: #ffffff;
+}
+
+.pub-filter:focus-visible {
+    outline: 2px solid #0F172A;
+    outline-offset: 2px;
+}
+
+/* Filtered-out papers and empty years (the grid's display rules would otherwise keep them visible) */
+.pubs-grid [hidden] {
+    display: none !important;
+}
 
 /* Research page: publications as a card grid (lab.html keeps the list) */
 .pubs-grid {
@@ -678,7 +721,7 @@ a strong {
 
 .uni-container {
     background-color: #fffefe;
-    padding: 12px 14px;
+    padding: 12px 14px 0;
     margin-bottom: 12px;
     border: 1px solid #edf1f4;
     border-radius: 12px;
@@ -704,7 +747,7 @@ a strong {
 
 .course-list {
     display: grid;
-    gap: 4px;
+    gap: 0; /* rows carry their own even padding, so buttons stay centered between dividers */
 }
 
 .course-item {
@@ -712,7 +755,7 @@ a strong {
     grid-template-columns: minmax(78px, max-content) 1fr auto;
     gap: 3px 12px;
     align-items: center;
-    padding: 6px 0;
+    padding: 10px 0; /* equal above and below, so the button sits mid-band */
     border-top: 1px solid #edf1f4;
 }
 
@@ -722,8 +765,6 @@ a strong {
     grid-row: 1 / span 2;
     justify-self: end;
     margin: 0;
-    min-height: 24px;
-    padding: 4px 8px;
 }
 
 .course-code {

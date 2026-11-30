@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.5 1.5 17 21">
+  <!-- résumé page in the site teal, with a lighter folded corner -->
+  <path fill="#059e8f" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/>
+  <path fill="#8fd6cc" d="M14 2l6 6h-4.5A1.5 1.5 0 0 1 14 6.5z"/>
+  <!-- profile photo -->
+  <circle cx="9" cy="10.2" r="2" fill="#fff"/>
+  <path fill="#fff" d="M5.8 15.4a3.2 3.2 0 0 1 6.4 0z"/>
+  <!-- text lines -->
+  <rect x="13" y="9.4" width="4.2" height="1.4" rx="0.7" fill="#fff"/>
+  <rect x="13" y="12.4" width="4.2" height="1.4" rx="0.7" fill="#fff"/>
+  <rect x="6.5" y="17.6" width="10.7" height="1.4" rx="0.7" fill="#fff"/>
+</svg>

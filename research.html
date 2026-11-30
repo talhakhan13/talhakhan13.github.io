@@ -62,12 +62,20 @@
 
                 <article class="post-content">
 
+                    <!-- Category filter: each paper's data-topics lists the chips it belongs to -->
+                    <div class="pub-filters" role="group" aria-label="Filter papers by topic">
+                        <button type="button" class="pub-filter is-active" data-topic="all" aria-pressed="true">All</button>
+                        <button type="button" class="pub-filter" data-topic="surgical" aria-pressed="false">Mixed reality in surgery</button>
+                        <button type="button" class="pub-filter" data-topic="multiuser" aria-pressed="false">Multi-user mixed reality</button>
+                        <button type="button" class="pub-filter" data-topic="ai" aria-pressed="false">Applied AI</button>
+                    </div>
+
                     <div class="pubs-container pubs-grid">
 
                         <h1 class="year-heading">2026</h1>
 
 
-                            <div class="paper-container">
+                            <div class="paper-container" data-topics="multiuser">
                                 <div>
                                     <a href="https://dl.acm.org/doi/10.1145/3785651.3831506">
                                         <img class="rounded-image"
@@ -104,7 +112,7 @@
                             </div>
 
 
-                            <div class="paper-container">
+                            <div class="paper-container" data-topics="ai">
                                 <div>
                                     <a href="https://dl.acm.org/doi/10.1145/3788851.3815021">
                                         <img class="rounded-image"
@@ -141,7 +149,7 @@
                             </div>
 
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1227/ons.0000000000002029">
                                     <img class="rounded-image"
@@ -181,7 +189,7 @@
 
 
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="ai">
                             <div>
                                 <a href="https://dl.acm.org/doi/10.1145/3772363.3798397">
                                     <img class="rounded-image"
@@ -215,7 +223,7 @@
 
                         <h1 class="year-heading">2025</h1>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1145/3773074" target="_blank">
                                     <img class="rounded-image"
@@ -241,7 +249,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="multiuser">
                             <div>
                                 <a href="https://doi.org/10.1145/3694907.3765920" target="_blank">
                                     <img class="rounded-image"
@@ -275,7 +283,7 @@
 
                         <h1 class="year-heading">2024</h1>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="multiuser">
                             <div>
                                 <a href="https://doi.org/10.1145/3698126" target="_blank">
                                     <img class="rounded-image"
@@ -311,7 +319,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.25259/sni_167_2024" target="_blank">
                                     <img class="rounded-image"
@@ -344,7 +352,7 @@
                         </div>
 
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="">
                             <div>
                                 <a href="https://dl.acm.org/doi/10.1145/3637432" target="_blank">
                                     <img class="rounded-image"
@@ -370,7 +378,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1109/VRW62533.2024.00326" target="_blank">
                                     <img class="rounded-image"
@@ -403,7 +411,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1109/VRW62533.2024.00041" target="_blank">
                                     <img class="rounded-image"
@@ -433,7 +441,7 @@
 
                         <h1 class="year-heading">2023</h1>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1109/TVCG.2023.3320214" target="_blank">
                                     <img class="rounded-image"
@@ -465,7 +473,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="ai">
                             <div>
                                 <a href="https://doi.org/10.1145/3584949" target="_blank">
                                     <img class="rounded-image"
@@ -495,7 +503,7 @@
 
                         <h1 class="year-heading">2022</h1>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1049/htl2.12036" target="_blank">
                                     <img class="rounded-image"
@@ -523,7 +531,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1145/3505284.3532970" target="_blank">
                                     <img class="rounded-image"
@@ -563,7 +571,7 @@
                             </div>
                         </div>
 
-                        <div class="paper-container">
+                        <div class="paper-container" data-topics="surgical">
                             <div>
                                 <a href="https://doi.org/10.1055/s-0042-1743699" target="_blank">
                                     <img class="rounded-image"
@@ -603,6 +611,26 @@
             // Long author lists are cut to two lines on the cards; show the full list on hover
             document.querySelectorAll('.pubs-grid .paper-title + h5').forEach(function(authors) {
                 authors.title = authors.textContent.replace(/\s+/g, ' ').trim();
+            });
+
+            // Topic filter: show only papers tagged with the chosen topic. Year headings
+            // only show under "All"; a filtered view is one continuous grid.
+            const filters = document.querySelectorAll('.pub-filter');
+            filters.forEach(function(chip) {
+                chip.addEventListener('click', function() {
+                    const topic = chip.dataset.topic;
+                    filters.forEach(function(c) {
+                        c.classList.toggle('is-active', c === chip);
+                        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+                    });
+                    document.querySelectorAll('.pubs-grid .paper-container').forEach(function(paper) {
+                        const topics = (paper.dataset.topics || '').split(' ');
+                        paper.hidden = topic !== 'all' && !topics.includes(topic);
+                    });
+                    document.querySelectorAll('.pubs-grid .year-heading').forEach(function(year) {
+                        year.hidden = topic !== 'all';
+                    });
+                });
             });
 
             const menuIcon = document.querySelector('.site-nav .menu-icon');

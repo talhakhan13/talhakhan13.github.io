@@ -630,6 +630,14 @@
                     document.querySelectorAll('.pubs-grid .year-heading').forEach(function(year) {
                         year.hidden = topic !== 'all';
                     });
+
+                    // Replay a short fade-up on whatever is now showing, all at once
+                    document.querySelectorAll('.pubs-grid .year-heading, .pubs-grid .paper-container').forEach(function(el) {
+                        el.classList.remove('pub-enter');
+                        if (el.hidden) return;
+                        void el.offsetWidth; // restart the animation
+                        el.classList.add('pub-enter');
+                    });
                 });
             });
 

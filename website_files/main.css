@@ -150,35 +150,46 @@ strong, b {
 .site-nav .page-link:not(:first-child) {
     margin-left: 20px;
 }
+/* Menu links: hovering only underlines (no color change) */
 .site-nav .page-link:hover {
-    color: #059e8f;
+    color: #ffffff;
 }
 
 /* Style for current active page link */
 .site-nav ul li.current a {
     color: #14B8A6; /* Highlight active page */
-    text-decoration: underline;
 }
 
 /* Smooth header hovers: color and underline fade in instead of snapping.
    Underline colors are explicit teal (not currentColor) so Safari animates them too. */
 .site-title,
-.lab-site-title,
-.site-nav .page-link {
+.lab-site-title {
     text-decoration: underline;
     text-decoration-color: rgba(5, 158, 143, 0);
     transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
-.site-title:hover,
-.site-nav .page-link:hover {
+.site-title:hover {
     text-decoration: underline;
     text-decoration-color: #059e8f;
 }
 
-.site-nav ul li.current a {
+.site-nav .page-link {
     text-decoration: underline;
-    text-decoration-color: #14B8A6;
+    text-decoration-color: rgba(255, 255, 255, 0);
+    transition: text-decoration-color 0.15s ease;
+}
+
+.site-nav .page-link:hover {
+    text-decoration: underline;
+    text-decoration-color: #ffffff;
+}
+
+/* The selected page is shown by its teal color alone: no underline, even on hover */
+.site-nav ul li.current a,
+.site-nav ul li.current a:hover {
+    color: #14B8A6;
+    text-decoration-color: rgba(20, 184, 166, 0);
 }
 
 /* Lab title: underline only the words, not (i²). Only the underline fades here;
@@ -574,8 +585,13 @@ a strong {
     transition: background-color 0.18s ease, color 0.18s ease;
 }
 
-.pub-filter:hover,
-.pub-filter.is-active {
+/* Selected chip is solid teal; hovering an unselected chip shows a lighter teal */
+.pub-filter:hover {
+    background-color: rgba(5, 158, 143, 0.30);
+}
+
+.pub-filter.is-active,
+.pub-filter.is-active:hover {
     background-color: #059e8f;
     color: #ffffff;
 }
@@ -583,6 +599,28 @@ a strong {
 .pub-filter:focus-visible {
     outline: 2px solid #0F172A;
     outline-offset: 2px;
+}
+
+/* Papers fade up into place after a filter is chosen */
+@keyframes pub-enter {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.pub-enter {
+    animation: pub-enter 0.32s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pub-enter {
+        animation: none;
+    }
 }
 
 /* Filtered-out papers and empty years (the grid's display rules would otherwise keep them visible) */

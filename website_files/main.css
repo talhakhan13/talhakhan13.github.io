@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap');
+
 
 /* ============================================
    GLOBAL RESET & BASE STYLES
@@ -13,11 +15,11 @@ body, h1, h2, h3, h4, h5, h6, p, blockquote, pre, hr, dl, dd, ol, ul, figure {
 }
 
 body {
-    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.6;
     font-weight: 300;
-    color: #111;
+    color: #1E293B;
     background-color: #fdfdfd;
     -webkit-text-size-adjust: 100%;
     text-align: left;
@@ -39,12 +41,12 @@ h2 {
 
 
 a {
-    color: #000000;
+    color: #0F172A;
     text-decoration: none;
 }
 
 a:hover {
-    color: #000000;
+    color: #0F172A;
     text-decoration: underline;
 }
 
@@ -97,7 +99,7 @@ strong, b {
     font-size: clamp(20px, 5vw, 40px);
     white-space: nowrap;
     font-weight: 500;
-    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     color: #fff;
     margin: 0;
 }
@@ -127,7 +129,7 @@ strong, b {
     margin: 0;
     padding: 0;
     text-transform: uppercase;
-    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -156,6 +158,39 @@ strong, b {
 .site-nav ul li.current a {
     color: #14B8A6; /* Highlight active page */
     text-decoration: underline;
+}
+
+/* Smooth header hovers: color and underline fade in instead of snapping.
+   Underline colors are explicit teal (not currentColor) so Safari animates them too. */
+.site-title,
+.lab-site-title,
+.site-nav .page-link {
+    text-decoration: underline;
+    text-decoration-color: rgba(5, 158, 143, 0);
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.site-title:hover,
+.site-nav .page-link:hover {
+    text-decoration: underline;
+    text-decoration-color: #059e8f;
+}
+
+.site-nav ul li.current a {
+    text-decoration: underline;
+    text-decoration-color: #14B8A6;
+}
+
+/* Lab title: underline only the words, not (i²). Only the underline fades here;
+   the color comes from the title itself, so both parts turn teal together. */
+.lab-site-title .title-text {
+    text-decoration: underline;
+    text-decoration-color: rgba(5, 158, 143, 0);
+    transition: text-decoration-color 0.15s ease;
+}
+
+.lab-site-title:hover .title-text {
+    text-decoration-color: #059e8f;
 }
 
 /* Hide menu icon on desktop */
@@ -187,17 +222,9 @@ strong, b {
 h1 {
     letter-spacing: 0px;
     line-height: 1;
-    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     color: #059e8f;
     margin-bottom: -10px;
-}
-
-.line {
-    width: 56px;
-    height: 3px;
-    margin: 16px 0 18px;
-    border-radius: 999px;
-    background: linear-gradient(90deg, #059e8f, rgba(5, 158, 143, 0.28));
 }
 
 .section-heading {
@@ -207,15 +234,36 @@ h1 {
     padding-bottom: 12px;
 }
 
+/* "Hello..." and "About Us" sit inside a box, so keep the gap to the text tighter */
+.about-me-text .section-heading {
+    margin-bottom: 18px;
+}
+
 .section-heading::after {
     content: "";
     position: absolute;
     left: 0;
     bottom: 0;
-    width: 56px;
+    width: 100%;
     height: 3px;
     border-radius: 999px;
     background: linear-gradient(90deg, #059e8f, rgba(5, 158, 143, 0.28));
+}
+
+/* Text palette (navy family from the header): body #1E293B, emphasis #0F172A, secondary #475569 */
+b,
+strong {
+    color: #0F172A;
+}
+
+a b,
+a strong {
+    color: inherit;
+}
+
+/* Paper authors and venue lines are secondary text; the bold venue name stays navy */
+.paper-container h5 {
+    color: #475569;
 }
 
 /* Rounded profile picture (used on index and research pages) */
@@ -253,7 +301,7 @@ h1 {
 }
 
 .about-me-text a {
-    color: #111;
+    color: #0F172A;
     font-weight: 500;
     text-decoration: underline;
     text-decoration-style: dotted;
@@ -338,19 +386,26 @@ h1 {
 }
 
 .paper-title {
-    color: #111827;
+    color: #0F172A;
     font-size: 18px;
     font-weight: 500;
     line-height: 1.3;
     margin-bottom: 6px;
 }
 
+/* Paper titles stay navy; a thin teal underline fades in on hover */
 .paper-title a {
     color: inherit;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.18s ease;
 }
 
 .paper-title a:hover {
-    color: #047f74;
+    color: inherit;
+    text-decoration-color: rgba(5, 158, 143, 0.35);
 }
 
 .paper-actions {
@@ -390,27 +445,28 @@ h1 {
 .pub-link-button {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    min-height: 28px;
-    padding: 5px 10px;
+    gap: 5px;
+    padding: 4px 9px 4px 6px;
     margin-top: 6px;
     margin-right: 7px; /* Space between buttons */
     margin-bottom: 5px; /* Ensure space for wrapping */
-    border: 1px solid #cbd5e1;
+    border: 1.5px solid #059e8f;
     border-radius: 6px;
-    color: #000000;
-    background-color: #f8fafc;
+    color: #0F172A;
+    background-color: transparent;
     text-decoration: none !important;
     font-size: 0.85em;
-    font-weight: 500;
+    font-weight: 600;
     line-height: 1;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
     white-space: nowrap;
     transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 
 .pub-link-button:hover {
-    background-color: #059e8f;
-    color: #ffffff;
+    background-color: rgba(5, 158, 143, 0.12);
+    color: #047f74;
     text-decoration: none !important;
     border-color: #059e8f;
 }
@@ -425,8 +481,8 @@ h1 {
 }
 
 .pub-link-button svg {
-    width: 25px;
-    height: 25px;
+    width: 20px;
+    height: 20px;
     vertical-align: middle;
     flex: 0 0 auto;
 }
@@ -458,18 +514,143 @@ h1 {
     width: 120px;
 }
 
+/* Year headings match the site's section headings: teal with the short gradient underline */
 .year-heading {
+    position: relative;
+    width: fit-content;
+    justify-self: start;
     margin-top: 40px;
     margin-bottom: 25px;
-    padding-bottom: 7px;
-    padding-left: 10px;
-    color: #334155;
-    border-left: 3px solid #059e8f;
-    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 12px;
+    color: #059e8f;
+}
+
+.year-heading::after,
+.course-container > h1::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #059e8f, rgba(5, 158, 143, 0.28));
+}
+
+/* On the lab page the years sit under "Publications", so keep them a step smaller */
+.section-heading + .pubs-container .year-heading {
+    font-size: 26px;
 }
 
 .year-heading:first-of-type {
     margin-top: 0px; 
+}
+
+
+/* Research page: publications as a card grid (lab.html keeps the list) */
+.pubs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.pubs-grid .year-heading {
+    grid-column: 1 / -1;
+    margin: 22px 0 0;
+}
+
+.pubs-grid .year-heading:first-of-type {
+    margin-top: 0;
+}
+
+.pubs-grid .paper-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+    padding: 0;
+    overflow: hidden;
+    text-align: left;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hovering anywhere on a tile outlines it in translucent teal and zooms the photo.
+   The 1px border plus a 0.5px ring reads as a 1.5px outline without shifting the layout. */
+.pubs-grid .paper-container:hover {
+    border-color: rgba(5, 158, 143, 0.35);
+    box-shadow: 0 0 0 0.5px rgba(5, 158, 143, 0.35);
+}
+
+.pubs-grid .paper-container:hover img.rounded-image {
+    transform: scale(1.045);
+    filter: saturate(1.04);
+}
+
+.pubs-grid .paper-container > div:first-child {
+    padding-right: 0;
+    margin-bottom: 0;
+}
+
+/* Same-size rounded frame on every card */
+.pubs-grid .paper-container > div:first-child {
+    padding: 12px 12px 0;
+}
+
+.pubs-grid .paper-container > div:first-child a {
+    display: block;
+    aspect-ratio: 16 / 10;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 0;
+}
+
+/* Fill the frame at the teaser's own proportions, trimming evenly from the center
+   (16:10 sits in the middle of the teasers' shapes, so trims stay small);
+   the hover zoom comes from the shared rule */
+.pubs-grid .paper-container img.rounded-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0;
+}
+
+/* Keep long author lists to two lines so cards stay similar heights;
+   the full list shows on hover (title set in research.html) */
+.pubs-grid .paper-title + h5 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+}
+
+.pubs-grid .paper-container > div:last-child {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 14px 16px 12px;
+}
+
+.pubs-grid .paper-title {
+    font-size: 17px;
+}
+
+.pubs-grid .paper-actions {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 6px;
+}
+
+@media screen and (max-width: 900px) {
+    .pubs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .pubs-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 
@@ -484,12 +665,11 @@ h1 {
 }
 
 .course-container > h1 {
-    margin-bottom: 18px;
-    padding-bottom: 6px;
-    padding-left: 10px;
-    color: #334155;
-    border-left: 3px solid #059e8f;
-    border-bottom: 1px solid #e5e5e5;
+    position: relative;
+    width: fit-content;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    color: #059e8f;
 }
 
 .course-container > .uni-container + h1 {
@@ -516,7 +696,7 @@ h1 {
     margin-bottom: 0;
     /* Removed: position: relative; */
     padding-left: 0; /* Removed padding for custom arrow */
-    color: #000000;
+    color: #1E293B;
     font-weight: normal;
     font-size: 16px;
     margin-left: 0; /* Use margin to indent list items */
@@ -553,12 +733,12 @@ h1 {
 }
 
 .course-title {
-    color: #111827;
+    color: #0F172A;
     font-weight: 500;
 }
 
 .course-meta {
-    color: #64748b;
+    color: #475569;
     font-size: 13px;
     line-height: 1.3;
     grid-column: 2 / 3;
@@ -567,7 +747,7 @@ h1 {
 
 /* Styling for university heading (was inline in HTML) */
 .uni-container h3 div {
-    color: #000000;
+    color: #0F172A;
     font-size: 1em;
     text-decoration: none;
     margin-bottom: 2px;
@@ -684,13 +864,9 @@ body {
 
 .lab-site-title,
 .lab-site-title:hover {
-    text-decoration: none !important;
+    text-decoration-color: rgba(5, 158, 143, 0);
 }
 
-
-.lab-site-title:hover .title-text {
-    text-decoration: underline;
-}
 
 .lab-site-title .math {
     font-family: "Times New Roman", "STIX Two Math", "Cambria Math", serif;
@@ -713,7 +889,7 @@ body {
     font-size: clamp(20px, 5vw, 40px);
     white-space: nowrap;
     font-weight: 500;
-    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     color: #fff;
     margin: 0;
 }
@@ -772,7 +948,7 @@ body {
 
 .member-card h4 {
     margin-top: 14px;
-    color: #111;
+    color: #0F172A;
     font-size: 18px;
     line-height: 1.25;
 }
@@ -780,7 +956,7 @@ body {
 .member-card p {
     margin: 2px 0 0;
     font-size: 14px;
-    color: #555;
+    color: #475569;
     line-height: 1.35;
 }
 
@@ -885,7 +1061,7 @@ body {
     .site-nav .page-link {
         display: block;
         padding: 9px 12px;
-        color: #000000;
+        color: #0F172A;
         background: none;
         text-align: left;
         border-radius: 8px;

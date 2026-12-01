@@ -20,7 +20,7 @@ body {
     line-height: 1.6;
     font-weight: 300;
     color: #1E293B;
-    background-color: #fdfdfd;
+    background-color: #F3EFE6; /* eggshell page; content boxes stay white */
     -webkit-text-size-adjust: 100%;
     text-align: left;
 }
@@ -294,7 +294,7 @@ a strong {
 }
 
 .about-me-container {
-    background-color: #ffffff;
+    background-color: #F8F6F1;
     border: 1px solid #edf1f4;
     border-radius: 12px;
     box-shadow: 0 4px 14px rgba(15, 23, 42, 0.035);
@@ -304,6 +304,37 @@ a strong {
 /* Text gets padding */
 .about-me-text {
     padding: 15px;
+}
+
+/* Home page: Hello and Latest News sit directly on the page, without a box */
+.about-me-container.plain,
+.news-container.plain {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.about-me-container.plain .about-me-text {
+    padding: 0 16px 0 0; /* keep the bio off the photo now that there's no box edge */
+}
+
+/* Thin warm line between page sections (lab page) */
+.section-rule {
+    border: 0;
+    border-top: 1px solid #DDD5C4;
+    margin: 22px 0 20px;
+}
+
+.section-rule + .section-heading {
+    margin-top: 0;
+}
+
+/* A thin warm line marks where the bio ends and Latest News begins */
+.news-container.plain {
+    padding: 20px 0 0;
+    margin-top: 22px;
+    border-top: 1px solid #DDD5C4;
+    border-radius: 0;
 }
 
 .bio-copy {
@@ -362,7 +393,7 @@ a strong {
 
 /* Index.html News Container */
 .news-container {
-    background-color: #fffefe;
+    background-color: #F8F6F1;
     padding: 18px;
     border: 1px solid #edf1f4;
     border-radius: 12px;
@@ -375,7 +406,7 @@ a strong {
 ============================================ */
 /* Main Publications Container */
 .pubs-container {
-    background-color: #fdfdfd;
+    background-color: transparent;
     padding: 15px;
     padding-bottom: 10px;
     margin-bottom: 10px;
@@ -384,7 +415,7 @@ a strong {
 
 /* Individual Paper Container (Desktop View) */
 .paper-container {
-    background-color: #fffefe;
+    background-color: #F8F6F1;
     padding: 16px;
     margin-bottom: 14px;
     border: 1px solid #edf1f4;
@@ -722,6 +753,25 @@ a strong {
     padding-top: 6px;
 }
 
+/* Research and Lab pages: papers sit on the page with just a hairline outline (no fill or shadow) */
+.pubs-grid.bare {
+    row-gap: 24px;
+    column-gap: 22px;
+}
+
+.pubs-grid.bare .paper-container {
+    background-color: transparent;
+    border: 1px solid #DDD5C4;
+    box-shadow: none;
+}
+
+/* on hover the hairline turns translucent teal, like before */
+.pubs-grid.bare .paper-container:hover {
+    background-color: transparent;
+    border-color: rgba(5, 158, 143, 0.35);
+    box-shadow: 0 0 0 0.5px rgba(5, 158, 143, 0.35);
+}
+
 @media screen and (max-width: 900px) {
     .pubs-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -739,7 +789,7 @@ a strong {
    PAGE CONTENT: TEACHING.HTML
 ============================================ */
 .course-container {
-    background-color: #fdfdfd;
+    background-color: transparent;
     padding: 15px;
     margin-bottom: 15px;
     border-radius: 10px;
@@ -758,12 +808,12 @@ a strong {
 }
 
 .uni-container {
-    background-color: #fffefe;
+    background-color: transparent; /* hairline style, matching the paper tiles */
     padding: 12px 14px 0;
     margin-bottom: 12px;
-    border: 1px solid #edf1f4;
+    border: 1px solid #DDD5C4;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.032);
+    box-shadow: none;
 }
 
 /* List/Course Styling (No Arrows) */
@@ -794,7 +844,7 @@ a strong {
     gap: 3px 12px;
     align-items: center;
     padding: 10px 0; /* equal above and below, so the button sits mid-band */
-    border-top: 1px solid #edf1f4;
+    border-top: 1px solid #E6DFD1;
 }
 
 .course-item .pub-link-button {
@@ -916,10 +966,10 @@ body {
     position: relative;
     overflow: visible;
     box-sizing: border-box;
-    background-color: #ffffff;
-    border: 1px solid #edf1f4;
+    background-color: transparent;
+    border: 1px solid #DDD5C4;
     border-radius: 8px;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.035);
+    box-shadow: none;
     line-height: 0;
     transition: background-color 0.26s ease, border-color 0.26s ease, box-shadow 0.26s ease;
 }
@@ -980,7 +1030,7 @@ body {
 
 
 .lab-section {
-    margin-bottom: 50px;
+    margin-bottom: 0; /* the section rule below sets the gap */
 }
 
 .members-grid {

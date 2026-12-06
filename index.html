@@ -86,11 +86,43 @@
                         }
                     </style>
                     
-                    <div class="home-hero-wrapper">
-                        <div class="about-me-container plain">
-                            <div class="about-me-text"> 
-                                <h1 class="section-heading">Hello...</h1>
-                                <p class="bio-copy">
+                    <style>
+.news-scroll{overflow-y:auto;padding-right:10px;scrollbar-width:thin;scrollbar-color:rgba(5,158,143,.45) transparent}
+.m5-hero{display:flex;align-items:center;gap:48px;margin:8px 0 0}
+.m5-photo{flex:0 0 270px;width:270px;height:270px;border-radius:50%;object-fit:cover;object-position:center 20%;box-shadow:0 8px 24px rgba(15,23,42,.12)}
+.m5-role{font-size:40px;line-height:1.15;font-weight:600;color:#047f74;margin:0 0 14px;letter-spacing:-.4px}
+.m5-aff{font-size:20px;line-height:1.5;color:#475569;margin:0}
+.m5-int{font-size:19px;font-weight:600;color:#0F172A;margin:18px 0 0}
+.m5-icons{display:flex;gap:26px;margin-top:26px}
+.m5-icons a{display:inline-flex}.m5-icons .inline-icon{height:32px!important;width:auto}.m5-icons .inline-icon-wide{height:26px!important}
+.m5-sec{margin-top:6px}@media (max-width:800px){.m5-hero{flex-direction:column;align-items:flex-start;gap:24px}.m5-photo{flex:none}.m5-role{font-size:32px}}
+.m5-sec .section-heading{margin-bottom:0}
+.m5-rule{border:0;border-top:1px solid #DDD5C4;margin:28px 0 22px}
+.m5-sec .section-heading{margin-bottom:16px}
+.m5-bio{font-size:17px;line-height:1.65;color:#1E293B;margin:0 0 12px}
+.m5-bio a{color:#0F172A;text-decoration:underline;text-decoration-color:rgba(15,23,42,.35);text-underline-offset:3px}
+.m5-list{margin:0 0 12px;padding:0;list-style:none}
+.m5-list li{position:relative;padding-left:24px;margin-bottom:10px;font-size:17px;line-height:1.65}
+.m5-list li::before{content:"";position:absolute;left:4px;top:.62em;border:5px solid transparent;border-left:7px solid #059e8f}
+.m5-news .styled-box{display:block;margin-bottom:14px;font-size:17px}
+.m5-news .styled-box b{width:auto;margin:0 0 3px;font-size:15px;color:#0F172A}
+</style>
+<div class="m5-hero">
+<img class="m5-photo" src="./website_files/talha.png" alt="">
+<div>
+<p class="m5-role">Assistant Professor</p>
+<p class="m5-aff">Department of Information Sciences and Technologies</p>
+<p class="m5-aff">Grand Valley State University</p>
+<p class="m5-int">Human-Computer Interaction · Mixed Reality · Applied AI</p>
+<p class="m5-icons">
+                                    <a href="./website_files/cv.pdf" title="Updated October 2026" aria-label="CV" title="CV"><img src="./website_files/icons/cv.svg" class="inline-icon" alt=""></a>
+                                    <a href="https://scholar.google.com/citations?hl=en&user=PuaVxhAAAAAJ" aria-label="Google Scholar" title="Google Scholar"><img src="./website_files/icons/google_scholar.png" class="inline-icon" alt=""></a>
+                                    <a href="mailto:talhakhan@gvsu.edu" aria-label="talhakhan[at]gvsu.edu" title="talhakhan[at]gvsu.edu"><img src="./website_files/icons/email.svg" class="inline-icon inline-icon-wide" alt=""></a>
+                                    <a href="https://www.linkedin.com/in/tk13" aria-label="LinkedIn" title="LinkedIn"><svg class="inline-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="#0a66c2"></rect><path fill="#fff" d="M6.2 9.5h2.6V18H6.2z M7.5 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z M10.4 9.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V18h-2.7z"></path></svg></a>
+                                </p>
+</div></div>
+<hr class="m5-rule">
+<div class="about-me-text" style="padding:0"><h1 class="section-heading">Hello...</h1><p class="bio-copy">
                                     I am an Assistant Professor in the Department of Information Sciences and Technologies at 
                                     <a href="https://www.gvsu.edu/">Grand Valley State University</a>, where I lead the <a href="lab.html">Immersive Interaction Lab.</a>
                                     I completed my PhD in 2025 from the 
@@ -107,48 +139,9 @@
                                     <a href="https://augmented-perception.org/">Augmented Perception Lab</a> at
                                     Carnegie Mellon University and in the <a href="https://www.tri.global/our-work/human-centered-ai">Human-Centered AI</a> division at 
                                     Toyota Research Institute.
-                                </p>
-                                <!-- quick links instead of full sentences -->
-                                <p class="bio-links">
-                                    <a href="./website_files/cv.pdf" title="Updated October 2026"><img src="./website_files/icons/cv.svg" class="inline-icon" alt=""><span>CV</span></a>
-                                    <a href="https://scholar.google.com/citations?hl=en&user=PuaVxhAAAAAJ"><img src="./website_files/icons/google_scholar.png" class="inline-icon" alt=""><span>Google Scholar</span></a>
-                                    <a href="mailto:talhakhan@gvsu.edu"><img src="./website_files/icons/email.svg" class="inline-icon inline-icon-wide" alt=""><span>talhakhan[at]gvsu.edu</span></a>
-                                    <a href="https://www.linkedin.com/in/tk13"><svg class="inline-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="#0a66c2"></rect><path fill="#fff" d="M6.2 9.5h2.6V18H6.2z M7.5 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z M10.4 9.5h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V18h-2.7z"></path></svg><span>LinkedIn</span></a>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="home-profile-photo">
-                            <a>
-                                <img class="rounded-image"
-                                     src="./website_files/talha.png"
-                                     alt="">
-                            </a>
-                        </div>
-                    </div>
-
-                    <style>
-                        .news-scroll {
-                            max-height: 180px;
-                            overflow-y: auto;
-                            padding-right: 10px;
-                            scrollbar-width: thin;
-                            scrollbar-color: rgba(5, 158, 143, 0.45) transparent;
-                        }
-
-                        .news-scroll::-webkit-scrollbar {
-                            width: 6px;
-                        }
-
-                        .news-scroll::-webkit-scrollbar-thumb {
-                            background: rgba(5, 158, 143, 0.45);
-                            border-radius: 999px;
-                        }
-                    </style>
-
-                    <div class="news-container plain">
-                        <h1 class="section-heading">Latest News</h1>
-                        <div class="news-scroll">
+                                </p></div>
+<hr class="m5-rule">
+<div class="news-container plain" style="border-top:0;margin-top:0;padding-top:0"><h1 class="section-heading">Latest News</h1><div class="news-scroll">
 
                         <div class="styled-box">
                             <b>Oct 2026</b>
@@ -269,10 +262,8 @@
                             <b>Apr 2022</b>
                             <span class="news-content-text">✈️ ACM CHI, New Orleans, USA</span>
                         </div>
-                        </div>
-                    </div>
-
-                    <script>
+                        </div></div>
+<script>
                         document.addEventListener('DOMContentLoaded', (event) => {
                             // Size the news box so exactly 6 items show, however they wrap
                             const newsScroll = document.querySelector('.news-scroll');
@@ -281,8 +272,8 @@
                                 if (items.length <= 6) return;
                                 newsScroll.style.maxHeight = (items[6].offsetTop - newsScroll.offsetTop) + 'px';
                             }
-                            fitNews();
-                            window.addEventListener('resize', fitNews);
+                            
+                            
 
                             const menuIcon = document.querySelector('.site-nav .menu-icon');
                             const siteNav = document.querySelector('.site-nav');
@@ -305,5 +296,5 @@
             </div>
     </footer>
 
-</body>
+<script>addEventListener('load',()=>{const n=document.querySelector('.news-scroll');const it=n.querySelectorAll('.styled-box');if(it.length>6)n.style.maxHeight=(it[6].offsetTop-n.offsetTop)+'px'})</script></body>
 </html>

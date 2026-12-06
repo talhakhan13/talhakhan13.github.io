@@ -20,7 +20,7 @@ body {
     line-height: 1.6;
     font-weight: 300;
     color: #1E293B;
-    background-color: #F3EFE6; /* eggshell page; content boxes stay white */
+    background-color: #FAFAF8; /* soft white */
     -webkit-text-size-adjust: 100%;
     text-align: left;
 }

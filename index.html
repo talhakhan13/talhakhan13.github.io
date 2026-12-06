@@ -88,18 +88,18 @@
                     
                     <style>
 .news-scroll{overflow-y:auto;padding-right:10px;scrollbar-width:thin;scrollbar-color:rgba(5,158,143,.45) transparent}
-.m5-hero{display:flex;align-items:center;gap:48px;margin:8px 0 0}
-.m5-photo{flex:0 0 270px;width:270px;height:270px;border-radius:50%;object-fit:cover;object-position:center 20%;box-shadow:0 8px 24px rgba(15,23,42,.12)}
-.m5-role{font-size:34px;line-height:1.15;font-weight:600;color:#059e8f;margin:0 0 14px;letter-spacing:-.4px}
-.m5-aff{font-size:20px;line-height:1.5;color:#475569;margin:0}
-.m5-int{font-size:19px;font-weight:600;color:#0F172A;margin:18px 0 0}
-.m5-icons{display:flex;gap:22px;margin-top:24px}
+.m5-hero{display:flex;align-items:center;gap:40px;margin:0}
+.m5-photo{flex:0 0 220px;width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:center 20%;box-shadow:0 8px 24px rgba(15,23,42,.12)}
+.m5-role{font-size:34px;line-height:1.15;font-weight:600;color:#059e8f;margin:0 0 8px;letter-spacing:-.4px}
+.m5-aff{font-size:19px;line-height:1.45;color:#475569;margin:0}
+.m5-int{font-size:18px;font-weight:600;color:#0F172A;margin:12px 0 0}
+.m5-icons{display:flex;gap:22px;margin-top:16px}
 .m5-icons a{display:inline-flex}.m5-icons .inline-icon{height:26px!important;width:auto}.m5-icons .inline-icon-wide{height:21px!important}
 .m5-sec{margin-top:6px}@media (max-width:800px){.m5-hero{flex-direction:column;align-items:flex-start;gap:24px}.m5-photo{flex:none}.m5-role{font-size:28px}}
 .about-me-text .bio-copy a{color:#2563EB;text-decoration:none}
 .about-me-text .bio-copy a:hover{color:#1D4ED8;text-decoration:underline;text-decoration-color:#1D4ED8}
 .m5-sec .section-heading{margin-bottom:0}
-.m5-rule{border:0;border-top:1px solid #DDD5C4;margin:28px 0 22px}
+.m5-rule{border:0;border-top:1px solid #DDD5C4;margin:18px 0 14px}
 .m5-sec .section-heading{margin-bottom:16px}
 .m5-bio{font-size:17px;line-height:1.65;color:#1E293B;margin:0 0 12px}
 .m5-bio a{color:#0F172A;text-decoration:underline;text-decoration-color:rgba(15,23,42,.35);text-underline-offset:3px}
@@ -125,14 +125,12 @@
 </div></div>
 <hr class="m5-rule">
 <div class="about-me-text" style="padding:0"><h1 class="section-heading">Hello...</h1><p class="bio-copy">
-                                    I am an Assistant Professor in the Department of Information Sciences and Technologies at 
-                                    <a href="https://www.gvsu.edu/">Grand Valley State University</a>, where I lead the <a href="lab.html">Immersive Interaction Lab.</a>
-                                    I completed my PhD in 2025 from the 
-                                    <a href="https://www.pitt.edu/">University of Pittsburgh</a>, where I was advised by 
-                                    <a href="https://surreality.pitt.edu/team/4/">Jacob Biehl</a>.
-                                    <br><br>
+                                    I'm a faculty member at <a href="https://www.gvsu.edu/">Grand Valley State University</a>, where I lead the <a href="lab.html">Immersive Interaction Lab</a>.
                                     My work lies in the general area of <b>human-computer interaction</b> (HCI). The goal of my research is to design and develop <b>mixed reality</b> (MR) systems that solve real-world problems by seamlessly integrating information into the physical world through virtual interfaces. I then evaluate how well people perform with these systems and how they perceive them, in settings ranging from the operating room to everyday life. My work has been published in leading venues such as ACM CHI, ACM ISS, ACM SUI, and IEEE ISMAR, where it received a Best Paper Award (2023).
                                     <br><br>
+                                    I completed my PhD in 2025 at the 
+                                    <a href="https://www.pitt.edu/">University of Pittsburgh</a>, where I was advised by 
+                                    <a href="https://surreality.pitt.edu/team/4/">Jacob Biehl</a>.
                                     During my doctoral studies, I co-founded the
                                     <a href="https://surreality.pitt.edu/">Surreality Lab</a>, a joint initiative between
                                     the University of Pittsburgh School of Computing and Information
@@ -267,12 +265,12 @@
                         </div></div>
 <script>
                         document.addEventListener('DOMContentLoaded', (event) => {
-                            // Size the news box so exactly 6 items show, however they wrap
+                            // Size the news box so exactly 5 items show, however they wrap
                             const newsScroll = document.querySelector('.news-scroll');
                             function fitNews() {
                                 const items = newsScroll.querySelectorAll('.styled-box');
-                                if (items.length <= 6) return;
-                                newsScroll.style.maxHeight = (items[6].offsetTop - newsScroll.offsetTop) + 'px';
+                                if (items.length <= 5) return;
+                                newsScroll.style.maxHeight = (items[5].offsetTop - newsScroll.offsetTop) + 'px';
                             }
                             
                             
@@ -298,5 +296,5 @@
             </div>
     </footer>
 
-<script>addEventListener('load',()=>{const n=document.querySelector('.news-scroll');const it=n.querySelectorAll('.styled-box');if(it.length>6)n.style.maxHeight=(it[6].offsetTop-n.offsetTop)+'px'})</script></body>
+<script>addEventListener('load',()=>{const n=document.querySelector('.news-scroll');const it=n.querySelectorAll('.styled-box');if(it.length>5)n.style.maxHeight=(it[5].offsetTop-n.offsetTop)+'px'})</script></body>
 </html>

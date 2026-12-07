@@ -1133,7 +1133,7 @@ body {
 
 .members-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 230px));
+    grid-template-columns: repeat(3, minmax(0, 200px));
     justify-content: center;
     gap: 28px 56px;
     margin-top: -12px;

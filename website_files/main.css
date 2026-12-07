@@ -1016,7 +1016,7 @@ body {
 /* Lab logo (inline SVG in lab.html; layers: cube-physical, cube-digital, overlap-clip): on hover the
    solid cube and the digital cube drift apart and the digital cube glows. The frosted overlap is
    clipped to the solid cube's outline (overlap-clip), which moves by the cubes' combined offset
-   (-180 - 440 = -620), so the frost always covers exactly where the two currently overlap. */
+   (-310 - 310 = -620), so the frost always covers exactly where the two currently overlap. */
 .lab-logo-svg {
     width: 100%;
     height: auto;
@@ -1031,12 +1031,12 @@ body {
 
 .lab-logo a:hover .cube-physical,
 .lab-logo a:focus-visible .cube-physical {
-    transform: translateX(-180px);
+    transform: translateX(-310px);
 }
 
 .lab-logo a:hover .cube-digital,
 .lab-logo a:focus-visible .cube-digital {
-    transform: translateX(440px);
+    transform: translateX(310px);
     filter: drop-shadow(0 0 24px rgba(5, 158, 143, 0.45));
 }
 
@@ -1060,13 +1060,13 @@ body {
 }
 
 @keyframes lab-logo-join-physical {
-    from { transform: translateX(-180px); }
+    from { transform: translateX(-310px); }
     to { transform: none; }
 }
 
 @keyframes lab-logo-join-digital {
     from {
-        transform: translateX(440px);
+        transform: translateX(310px);
         filter: drop-shadow(0 0 24px rgba(5, 158, 143, 0.45));
     }
     to {

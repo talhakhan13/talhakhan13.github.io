@@ -80,7 +80,7 @@
 .c-fact p{margin:0;line-height:1.55;color:#1E293B}
 .g-bar{display:flex;gap:4px;border-radius:10px;overflow:hidden}
 .g-seg{background:rgba(5,158,143,.10);padding:10px 14px;font-size:15px;color:#0F172A;white-space:nowrap}
-.g-seg:first-child{background:rgba(5,158,143,.18)}
+
 .g-seg b{color:#047f74;font-weight:600;margin-right:4px}
 @media (max-width:700px){.g-bar{flex-wrap:wrap}.g-seg{flex:1 1 45%!important}}
 .c-grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -97,12 +97,10 @@
 .c-table tr.off td{color:#94A3B8}
 .m-num{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#047f74}
 .m-name{font-size:16px;font-weight:600;line-height:1.3}
-.m-weeks{font-size:13px;color:#64748B}
 .m-head{display:flex;align-items:baseline;gap:12px;margin:18px 0 4px;scroll-margin-top:16px}
 .m-head:first-child{margin-top:0}
 .m-head .m-name{font-size:19px;color:#0F172A}
-.m-head .m-weeks{margin-left:auto}
-@media (max-width:500px){.m-head{flex-wrap:wrap}.m-head .m-weeks{margin-left:0}}
+.m-head @media (max-width:500px){.m-head{flex-wrap:wrap}}
 .s-list{display:flex;flex-direction:column;gap:6px}
 .s-week{display:grid;grid-template-columns:90px minmax(0,1fr);gap:18px;align-items:center;padding:12px 18px;border-radius:10px;background:#FFFFFF;border:1px solid #E6E1D6;border-left:4px solid #059e8f}
 .s-wk{display:flex;flex-direction:column}
@@ -159,26 +157,26 @@
 <div class="c-sec">
     <h1 class="section-heading">Schedule</h1>
     <div class="s-list">
-        <div class="m-head" id="module-1"><span class="m-num">Module 1</span><span class="m-name">Fundamentals of AR/VR</span><span class="m-weeks">Weeks 1–4</span></div>
+        <div class="m-head" id="module-1"><span class="m-num">Module 1</span><span class="m-name">Fundamentals of AR/VR</span></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 1</span></div><ul><li class="s-day"><span class="s-dn">Mon, Aug 31</span><span>Introduction: the Immersive Interaction Lab, what is AR/VR (the reality–virtuality continuum), and what this class is about</span></li><li class="s-day"><span class="s-dn">Wed, Sep 2</span><span>History of mixed reality; anatomy of AR/VR systems; AR/VR interaction and good design</span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 2</span></div><ul><li class="s-day s-off"><span class="s-dn">Mon, Sep 7</span><span>Labor Day <span class="pill pill-off">No class</span></span></li><li class="s-day"><span class="s-dn">Wed, Sep 9</span><span>Introduction to Unity (in-class setup)</span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 3</span></div><ul><li class="s-day"><span class="s-dn">Mon, Sep 14</span><span>Selection: near-field, far-field, improving selection; target acquisition and Fitts’ Law</span></li><li class="s-day"><span class="s-dn">Wed, Sep 16</span><span>Manipulation: move, rotate, scale, constraints; bimanual interaction; user-authored manipulation; error minimization <span class="pill pill-hw">Homework 1 assigned</span></span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 4</span></div><ul><li class="s-day"><span class="s-dn">Mon, Sep 21</span><span>Human visual system; eye movement; eye tracking</span></li><li class="s-day"><span class="s-dn">Wed, Sep 23</span><span>Navigation in AR/VR: walking, steering, locomotion</span></li></ul></div>
-        <div class="m-head" id="module-2"><span class="m-num">Module 2</span><span class="m-name">Reading and presenting AR/VR research</span><span class="m-weeks">Weeks 5–7</span></div>
+        <div class="m-head" id="module-2"><span class="m-num">Module 2</span><span class="m-name">Reading and presenting AR/VR research</span></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 5</span></div><ul><li class="s-day"><span class="s-dn">Mon, Sep 28</span><span>How to present an AR/VR paper in depth</span></li><li class="s-day"><span class="s-dn">Wed, Sep 30</span><span>Homework 1 showcase <span class="pill pill-hw">Homework</span></span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 6</span></div><ul><li class="s-day"><span class="s-dn">Mon, Oct 5</span><span>Student paper presentations I <span class="pill pill-pres">Presentations</span></span></li><li class="s-day"><span class="s-dn">Wed, Oct 7</span><span>Student paper presentations I <span class="pill pill-pres">Presentations</span></span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 7</span></div><ul><li class="s-day s-off"><span class="s-dn">Mon, Oct 12</span><span>Travel <span class="pill pill-off">No class</span></span></li><li class="s-day s-off"><span class="s-dn">Wed, Oct 14</span><span>Travel <span class="pill pill-off">No class</span></span></li></ul></div>
-        <div class="m-head" id="module-3"><span class="m-num">Module 3</span><span class="m-name">AR/VR study design and system evaluation</span><span class="m-weeks">Weeks 8–9</span></div>
+        <div class="m-head" id="module-3"><span class="m-num">Module 3</span><span class="m-name">AR/VR study design and system evaluation</span></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 8</span></div><ul><li class="s-day"><span class="s-dn">Mon, Oct 19</span><span>Project proposals: in-class discussion <span class="pill pill-proj">Project</span></span></li><li class="s-day"><span class="s-dn">Wed, Oct 21</span><span>Designing an AR/VR study: research questions, hypotheses, independent and dependent variables, within- and between-subject designs, counterbalancing, order effects, sample size, mixed methods</span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 9</span></div><ul><li class="s-day s-off"><span class="s-dn">Mon, Oct 26</span><span>Fall Break <span class="pill pill-off">No class</span></span></li><li class="s-day"><span class="s-dn">Wed, Oct 28</span><span>Evaluating an AR/VR study: task performance, errors, workload, cybersickness, usability, interviews, behavioral logs, pilot testing, research ethics</span></li></ul></div>
-        <div class="m-head" id="module-4"><span class="m-num">Module 4</span><span class="m-name">Computer vision for AR/VR</span><span class="m-weeks">Weeks 10–12</span></div>
+        <div class="m-head" id="module-4"><span class="m-num">Module 4</span><span class="m-name">Computer vision for AR/VR</span></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 10</span></div><ul><li class="s-day"><span class="s-dn">Mon, Nov 2</span><span>Computer vision algebra: vectors, rotation, translation, scaling, homogeneous coordinates (on the board; please take notes)</span></li><li class="s-day"><span class="s-dn">Wed, Nov 4</span><span>Computer vision cameras: geometric camera models</span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 11</span></div><ul><li class="s-day"><span class="s-dn">Mon, Nov 9</span><span>Computer vision 2D: geometric camera models, camera calibration, SVD, Lagrangian constrained optimization, radial distortion</span></li><li class="s-day"><span class="s-dn">Wed, Nov 11</span><span>Project checkpoint <span class="pill pill-proj">Project</span></span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 12</span></div><ul><li class="s-day"><span class="s-dn">Mon, Nov 16</span><span>Computer vision 3D: multi-view geometry, epipolar geometry, essential and fundamental matrices</span></li><li class="s-day"><span class="s-dn">Wed, Nov 18</span><span>Student paper presentations II <span class="pill pill-pres">Presentations</span></span></li></ul></div>
-        <div class="m-head" id="module-5"><span class="m-num">Module 5</span><span class="m-name">Multi-user MR, privacy, and ethics</span><span class="m-weeks">Weeks 13–14</span></div>
+        <div class="m-head" id="module-5"><span class="m-num">Module 5</span><span class="m-name">Multi-user MR, privacy, and ethics</span></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 13</span></div><ul><li class="s-day"><span class="s-dn">Mon, Nov 23</span><span>Student paper presentations II <span class="pill pill-pres">Presentations</span></span></li><li class="s-day s-off"><span class="s-dn">Wed, Nov 25</span><span>Thanksgiving Break <span class="pill pill-off">No class</span></span></li></ul></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 14</span></div><ul><li class="s-day"><span class="s-dn">Mon, Nov 30</span><span>Collaborative AR/VR: in-person and remote collaboration, awareness mechanisms</span></li><li class="s-day"><span class="s-dn">Wed, Dec 2</span><span>Privacy, ethics, and usability tradeoffs in AR/VR</span></li></ul></div>
-        <div class="m-head" id="module-6"><span class="m-num">Module 6</span><span class="m-name">Final projects</span><span class="m-weeks">Week 15</span></div>
+        <div class="m-head" id="module-6"><span class="m-num">Module 6</span><span class="m-name">Final projects</span></div>
         <div class="s-week"><div class="s-wk"><span class="s-num">Week 15</span></div><ul><li class="s-day"><span class="s-dn">Mon, Dec 7</span><span>Final project presentations and demos <span class="pill pill-proj">Project</span></span></li><li class="s-day"><span class="s-dn">Wed, Dec 9</span><span>Final project presentations and demos <span class="pill pill-proj">Project</span></span></li></ul></div>
     </div>
     <p class="c-note">Tentative; topics may shift during the semester.</p>
@@ -189,9 +187,9 @@
     <h1 class="section-heading">Grading</h1>
     <div class="g-bar">
         <div class="g-seg" style="flex:40"><b>40%</b> Project</div>
+        <div class="g-seg" style="flex:20"><b>20%</b> Homeworks</div>
         <div class="g-seg" style="flex:20"><b>20%</b> Presentations</div>
         <div class="g-seg" style="flex:20"><b>20%</b> Participation</div>
-        <div class="g-seg" style="flex:20"><b>20%</b> Homeworks</div>
     </div>
     <p class="c-note">Due dates are posted on Canvas or announced in class. Percentages may change as the semester progresses.</p>
 </div>

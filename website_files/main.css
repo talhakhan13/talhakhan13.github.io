@@ -881,6 +881,15 @@ a strong {
     margin: 0;
 }
 
+.course-links {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    justify-self: end;
+    align-self: center;
+    display: flex;
+    gap: 8px;
+}
+
 .course-code {
     color: #047f74;
     font-weight: 600;
@@ -1417,5 +1426,12 @@ body {
         grid-column: auto;
         grid-row: auto;
         justify-self: start;
+    }
+
+    .course-links {
+        grid-column: auto;
+        grid-row: auto;
+        justify-self: start;
+        flex-wrap: wrap;
     }
 }

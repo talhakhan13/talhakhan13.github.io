@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <title>Introduction to Programming in Python</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="description" content="CIS 162: Computer Science I (Introduction to Programming in Python), Grand Valley State University">
+    <link rel="stylesheet" href="./website_files/main.css">
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="wrapper">
+
+            <a class="site-title" href="https://talhakhan13.github.io/">Talha Khan</a>
+
+            <nav class="site-nav">
+                <a href="javascript:void(0)" class="menu-icon menu.open">
+                    <svg viewBox="0 0 18 15">
+                        <path fill="#424242"
+                              d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0
+                                 C0,0.665,0.665,0,1.484,0h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"></path>
+                        <path fill="#424242"
+                              d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0
+                                 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"></path>
+                        <path fill="#424242"
+                              d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0
+                                 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"></path>
+                    </svg>
+                </a>
+                <div class="trigger">
+                    <h1>Main Navigation</h1>
+                    <ul class="menu">
+                        <li><a href="https://talhakhan13.github.io/" class="page-link">Home</a></li>
+                        <li><a href="lab.html" class="page-link">Lab</a></li>
+                        <li><a href="research.html" class="page-link">Research</a></li>
+                        <li class="current"><a href="teaching.html" class="page-link">Teaching</a></li>
+                    </ul>
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+
+    <div class="page-content">
+        <div class="wrapper">
+            <div class="post">
+                <article class="post-content">
+<style>
+.c-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:40px;align-items:start;margin:4px 0 0}
+.c-hero-text{justify-self:start;padding-top:6px}
+.c-about-sec .c-text,.c-about-sec .c-fact p,.c-pol .c-fact p{text-align:justify;hyphens:auto}
+.c-code{font-size:15px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#475569;margin:0 0 14px}
+.c-title{font-size:34px;line-height:1.15;font-weight:600;color:#059e8f;margin:0 0 6px;letter-spacing:-.4px}
+.c-meta{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;font-size:17px;color:#475569;margin:6px 0 0}
+.c-meta span{display:contents}
+.c-meta b{color:#0F172A;font-weight:600}
+.c-meta a{color:#2563EB;text-decoration:none}.c-meta a:hover{text-decoration:underline}
+.c-rule{border:0;border-top:1px solid #DDD5C4;margin:22px 0 16px}
+.c-sec .section-heading{margin-bottom:16px}
+.c-text{line-height:1.6;margin:0 0 10px}
+.c-text a,.c-fact a{color:#2563EB;text-decoration:none}.c-text a:hover,.c-fact a:hover{text-decoration:underline}
+.c-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;margin-top:14px}
+.c-fact h3{font-size:16px;margin:0 0 4px;color:#0F172A}
+.c-fact p{margin:0;line-height:1.55;color:#1E293B}
+.c-sub{font-size:16px;margin:18px 0 6px;color:#0F172A}
+.c-obj{columns:2;column-gap:40px;margin:0;padding-left:20px}
+.c-obj li{margin-bottom:4px;line-height:1.5;break-inside:avoid}
+.c-note{font-size:14px;color:#475569;margin:10px 0 0}
+/* code card */
+.py-card{background:#0F172A;border-radius:14px;box-shadow:0 10px 28px rgba(15,23,42,.18);overflow:hidden}
+.py-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#1E293B}
+.py-bar i{width:10px;height:10px;border-radius:50%;background:#475569;display:block}
+.py-bar span{margin-left:8px;font-size:12.5px;color:#94A3B8;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.py-card pre{margin:0;padding:16px 18px 18px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;color:#E2E8F0;overflow-x:auto;background:none;border:0}
+.py-card .k{color:#5EEAD4}.py-card .s{color:#FCD34D}.py-card .f{color:#93C5FD}.py-card .c{color:#64748B;font-style:italic}
+/* grading */
+.g-bar{display:flex;gap:4px;border-radius:10px;overflow:hidden}
+.g-seg{background:rgba(5,158,143,.10);padding:10px 14px;font-size:15px;color:#0F172A;white-space:nowrap}
+.g-seg b{color:#047f74;font-weight:600;margin-right:4px}
+.g-scale{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.g-scale span{font-size:14px;color:#1E293B;border:1px solid #E6E1D6;background:#fff;border-radius:8px;padding:4px 10px}
+.g-scale b{color:#047f74;font-weight:600;margin-right:6px}
+.g-rule{background:rgba(5,158,143,.07);border-left:3px solid #059e8f;padding:8px 12px;margin:14px 0 0;font-size:15px;line-height:1.55;color:#1E293B}
+/* schedule */
+.m-num{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#047f74}
+.m-name{font-size:19px;font-weight:600;line-height:1.3;color:#0F172A}
+.m-head{display:flex;align-items:baseline;gap:12px;margin:18px 0 4px}
+.m-head:first-child{margin-top:0}
+.s-list{display:flex;flex-direction:column;gap:6px}
+.s-week{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:center;padding:12px 18px;border-radius:10px;background:#FFFFFF;border:1px solid #E6E1D6;border-left:4px solid #059e8f}
+.s-wk{display:flex;flex-direction:column}
+.s-num{font-size:15px;font-weight:600;color:#047f74}
+.s-dates{font-size:13.5px;font-weight:500;color:#475569}
+.s-topic{font-size:15.5px;line-height:1.45;color:#0F172A;margin:0}
+.s-read{font-size:13.5px;line-height:1.45;color:#64748B;margin:3px 0 0}
+.s-off{color:#94A3B8}
+.pill{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.3px;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.pill-off{background:#EEF2F6;color:#64748B}
+.pill-proj{background:#FEF3C7;color:#92400E}
+.pill-exam{background:#EEF2FF;color:#4338CA}
+/* faq */
+.faq-item{padding:12px 0;border-bottom:1px solid #EEE9DF}
+.faq-item h3{font-size:17px;margin:0;color:#0F172A}
+.faq-item p{margin:6px 0 0;line-height:1.6}
+.faq a{color:#2563EB;text-decoration:none}.faq a:hover{text-decoration:underline}
+@media (max-width:800px){.c-hero{grid-template-columns:1fr;gap:24px}.c-facts{grid-template-columns:1fr}.c-title{font-size:28px}.c-obj{columns:1}.g-bar{flex-wrap:wrap}.g-seg{flex:1 1 45%!important}}
+@media (max-width:600px){.s-week{grid-template-columns:1fr;gap:6px}.s-wk{flex-direction:row;justify-content:space-between;align-items:baseline}.py-card pre{font-size:12.5px}}
+</style>
+
+<div class="c-hero">
+  <div class="c-hero-text">
+    <h1 class="c-title">Introduction to Programming in Python</h1>
+    <p class="c-code">CIS 162 · Computer Science I &nbsp;|&nbsp; Winter 2026</p>
+    <div class="c-meta"><span><b>Instructor</b> <a href="https://talhakhan13.github.io/">Talha Khan</a></span><span><b>Lectures</b> Online, asynchronous (new videos each week)</span><span><b>Labs</b> Tue, 4:00–5:50 PM, online on Zoom</span><span><b>Office hours</b> Wed, 4:00–5:00 PM on Zoom, or by appointment</span><span><b>Email</b> talhakhan[at]gvsu.edu</span></div>
+  </div>
+  <div class="py-card" aria-hidden="true">
+    <div class="py-bar"><i></i><i></i><i></i><span>semester.py</span></div>
+<pre><span class="k">class</span> <span class="f">Student</span>:
+    <span class="k">def</span> <span class="f">__init__</span>(self, name):
+        self.name = name
+        self.skills = []
+
+    <span class="k">def</span> <span class="f">learn</span>(self, topic):
+        self.skills.append(topic)
+
+<span class="c"># 15 weeks, one idea at a time</span>
+you = Student(<span class="s">"you"</span>)
+<span class="k">for</span> topic <span class="k">in</span> [<span class="s">"variables"</span>, <span class="s">"loops"</span>,
+              <span class="s">"lists"</span>, <span class="s">"classes"</span>]:
+    you.learn(topic)</pre>
+  </div>
+</div>
+
+<hr class="c-rule">
+<div class="c-sec c-about-sec">
+    <h1 class="section-heading">About the Course</h1>
+    <p class="c-text">This course teaches you how to write programs in Python, starting from the very beginning. You will learn how to give a computer step-by-step instructions, how to make it decide between options, and how to have it repeat a task. More importantly, you will learn to think like a programmer: take a problem, break it into smaller pieces, and solve it one piece at a time.</p>
+    <h3 class="c-sub">By the end of the course, you will be able to</h3>
+    <ul class="c-obj">
+        <li>Read a piece of code and understand what it does</li>
+        <li>Write programs that make decisions (if this, then that)</li>
+        <li>Write programs that repeat steps automatically</li>
+        <li>Store and organize information, like lists of names or scores</li>
+        <li>Build a class from a written description</li>
+        <li>Find and fix mistakes in your code</li>
+    </ul>
+    <div class="c-facts">
+        <div class="c-fact"><h3>Prerequisite</h3><p>MTH 110.</p></div>
+        <div class="c-fact"><h3>Language and tools</h3><p><a href="https://www.python.org/downloads/" target="_blank">Python</a> with <a href="https://code.visualstudio.com/" target="_blank">VS Code</a>, both free. The first lab walks you through installing everything on your own laptop.</p></div>
+        <div class="c-fact"><h3>Textbook</h3><p>No textbook is required. The main e-textbook is <a href="https://learning.oreilly.com/library/view/python-crash-course/9781098156664" target="_blank"><i>Python Crash Course</i>, 3rd Edition</a> by Eric Matthes, free through the GVSU library (log in with your institution and your student email).</p></div>
+        <div class="c-fact"><h3>Course sites</h3><p>Lecture videos, in-class activities, exams, grades, and announcements are on Blackboard. Labs, projects, and the lab exam are on <a href="https://us.prairielearn.com" target="_blank">PrairieLearn</a>.</p></div>
+    </div>
+</div>
+
+<hr class="c-rule">
+<div class="c-sec">
+    <h1 class="section-heading">Schedule</h1>
+    <div class="s-list">
+        <div class="m-head"><span class="m-num">Module 1</span><span class="m-name">Programming foundations</span></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 1</span><span class="s-dates">Jan 12</span></div><div><p class="s-topic">Introduction; what is a computer?; critical thinking and algorithms</p><p class="s-read">Reading: Variables, Ch. 1 &amp; 2</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 2</span><span class="s-dates">Jan 19</span></div><div><p class="s-topic">Variables; print statements; what is a program? <span class="pill pill-off">No class Mon · MLK Day</span></p><p class="s-read">Reading: Strings and Numbers, Ch. 2</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 3</span><span class="s-dates">Jan 26</span></div><div><p class="s-topic">Variables, types, operators, and string variables</p><p class="s-read">Reading: rest of Ch. 2</p></div></div>
+        <div class="m-head"><span class="m-num">Module 2</span><span class="m-name">Functions and control flow</span></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 4</span><span class="s-dates">Feb 2</span></div><div><p class="s-topic">Functions</p><p class="s-read">Reading: Defining a Function – Return Values, Ch. 8</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 5</span><span class="s-dates">Feb 9</span></div><div><p class="s-topic">Conditionals <span class="pill pill-proj">Project 1 due Fri</span></p><p class="s-read">Reading: A Simple Example – if Statements, Ch. 5</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 6</span><span class="s-dates">Feb 16</span></div><div><p class="s-topic">Loops <span class="pill pill-exam">Midterm 1</span></p><p class="s-read">Reading: How the input() Function Works – Introducing Loops, Ch. 7</p></div></div>
+        <div class="m-head"><span class="m-num">Module 3</span><span class="m-name">Data structures and debugging</span></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 7</span><span class="s-dates">Feb 23</span></div><div><p class="s-topic">Lists</p><p class="s-read">Reading: all sections, Ch. 3</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 8</span><span class="s-dates">Mar 2</span></div><div><p class="s-topic">Debugging and dictionaries</p><p class="s-read">Reading: A Simple Dictionary – Looping Through a Dictionary, Ch. 6</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 9</span><span class="s-dates">Mar 9</span></div><div><p class="s-topic s-off">Spring Break <span class="pill pill-off">No class</span></p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 10</span><span class="s-dates">Mar 16</span></div><div><p class="s-topic">Nested data structures and loops <span class="pill pill-proj">Project 2 due Fri</span></p><p class="s-read">Reading: Nesting, Ch. 6</p></div></div>
+        <div class="m-head"><span class="m-num">Module 4</span><span class="m-name">Classes and files</span></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 11</span><span class="s-dates">Mar 23</span></div><div><p class="s-topic">Classes <span class="pill pill-exam">Midterm 2</span></p><p class="s-read">Reading: Creating and Using a Class – Working with Classes, Ch. 9</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 12</span><span class="s-dates">Mar 30</span></div><div><p class="s-topic">Classes (continued) <span class="pill pill-proj">Project 3 assigned</span></p><p class="s-read">Reading: Creating and Using a Class – Working with Classes, Ch. 9</p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 13</span><span class="s-dates">Apr 6</span></div><div><p class="s-topic">Files and interacting with the underlying system</p><p class="s-read">Reading: Reading from a File – Writing to a File, Ch. 10</p></div></div>
+        <div class="m-head"><span class="m-num">Module 5</span><span class="m-name">Beyond the basics</span></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 14</span><span class="s-dates">Apr 13</span></div><div><p class="s-topic">Advanced Python concepts: functional programming with map, filter, and reduce <span class="pill pill-exam">Lab exam</span></p></div></div>
+        <div class="s-week"><div class="s-wk"><span class="s-num">Week 15</span><span class="s-dates">Apr 20</span></div><div><p class="s-topic">Review, catch up, and what’s next? <span class="pill pill-exam">Final exam</span><span class="pill pill-proj">Project 3 due Tue</span></p></div></div>
+    </div>
+    <p class="c-note">Dates are the start of each week. Tentative; if the class needs more time on a concept, the final weeks leave room for review and catch-up.</p>
+</div>
+
+<hr class="c-rule">
+<div class="c-sec">
+    <h1 class="section-heading">Grading</h1>
+    <div class="g-bar">
+        <div class="g-seg" style="flex:26"><b>26%</b> Midterms</div>
+        <div class="g-seg" style="flex:18"><b>18%</b> Labs</div>
+        <div class="g-seg" style="flex:18"><b>18%</b> Projects</div>
+        <div class="g-seg" style="flex:15"><b>15%</b> Final exam</div>
+        <div class="g-seg" style="flex:13"><b>13%</b> Lab exam</div>
+        <div class="g-seg" style="flex:10"><b>10%</b> Activities</div>
+    </div>
+    <div class="g-scale">
+        <span><b>A</b>93%</span><span><b>A−</b>90%</span><span><b>B+</b>87%</span><span><b>B</b>83%</span><span><b>B−</b>80%</span><span><b>C+</b>77%</span><span><b>C</b>73%</span><span><b>C−</b>70%</span><span><b>D+</b>67%</span><span><b>D</b>60%</span><span><b>F</b>below 60%</span>
+    </div>
+    <p class="g-rule">You need a combined average of at least 60% across the two midterms, the lab exam, and the final exam to earn a C or better. Below that, your final grade can be no higher than a C−. Most computing majors need a C in CIS 162 to take CIS 163.</p>
+</div>
+
+<hr class="c-rule">
+<div class="c-sec c-pol">
+    <h1 class="section-heading">Coursework</h1>
+    <div class="c-facts">
+        <div class="c-fact"><h3>Labs (18%)</h3><p>Weekly lab modules on PrairieLearn, each due before the next module opens. The lab meets live on Zoom every Tuesday, where you can work through the module and get help. Labs must be your own original work.</p></div>
+        <div class="c-fact"><h3>Programming projects (3 × 6%)</h3><p>Three projects on PrairieLearn, done on your own time, that grow in complexity as your skills do. Start early and budget enough time.</p></div>
+        <div class="c-fact"><h3>Midterm exams (2 × 13%)</h3><p>Taken online and asynchronously on Blackboard, within a set time window.</p></div>
+        <div class="c-fact"><h3>Lab exam (13%)</h3><p>Near the end of the term on PrairieLearn, working alone at a computer during the regular lab session. Open notes and open book.</p></div>
+        <div class="c-fact"><h3>Final exam (15%)</h3><p>Like the midterms, taken online and asynchronously on Blackboard within a set time window.</p></div>
+        <div class="c-fact"><h3>In-class activities (10%)</h3><p>Posted on Blackboard as discussions. Participate to receive credit.</p></div>
+    </div>
+</div>
+
+<hr class="c-rule">
+<div class="c-sec c-pol">
+    <h1 class="section-heading">Policies</h1>
+    <div class="c-facts">
+        <div class="c-fact"><h3>AI use</h3><p>You may use AI tools such as ChatGPT or GitHub Copilot to assist with programming projects, as a tool, not a replacement for thinking, and you will upload your transcripts. You must fully understand everything you submit. Exams are taken without AI, and you must do well enough on them to pass.</p></div>
+        <div class="c-fact"><h3>Collaboration</h3><p>You may work with a partner on labs and projects, and get help from professors and tutors at the Computing Success Center. With anyone else, keep discussions high-level and don’t look at each other’s code. Document any collaboration and cite code you find online.</p></div>
+        <div class="c-fact"><h3>Late work</h3><p>Labs and projects lose 10% per day late, for up to 3 days, counting weekend days. For example, a 90% submission two days late is worth 72%. After 3 days, no credit. If something comes up, please talk to me.</p></div>
+        <div class="c-fact"><h3>Getting help</h3><p>Ask questions anytime and come to office hours. The <a href="https://www.gvsu.edu/computing/student-success-center-13.htm" target="_blank">Computing Success Center</a> offers free drop-in tutoring for CIS 162, and the <a href="http://www.gvsu.edu/tc/" target="_blank">GVSU Tutoring Center</a> offers one-on-one tutoring.</p></div>
+        <div class="c-fact"><h3>Academic honesty</h3><p>Follow the <a href="https://www.gvsu.edu/policies/category.htm?categoryId=2D0C8EF7-9959-9B01-959C403E725313F3" target="_blank">GVSU Student Code</a> and the <a href="https://www.gvsu.edu/computing/academic-honesty-30.htm" target="_blank">College of Computing academic honesty guidelines</a>. No electronic transfer of code between students, and don’t post solutions online. You should be able to explain and defend anything you submit.</p></div>
+        <div class="c-fact"><h3>Accessibility</h3><p>Let me know if you need accommodations, and contact <a href="https://www.gvsu.edu/accessibility/" target="_blank">Student Accessibility Resources</a> at 616-331-2490. See also the <a href="http://www.gvsu.edu/coursepolicies/" target="_blank">GVSU course policies</a>.</p></div>
+    </div>
+</div>
+
+<hr class="c-rule">
+<div class="c-sec faq">
+    <h1 class="section-heading">FAQ</h1>
+    <div class="faq-item">
+        <h3>Do I need programming experience?</h3>
+        <p>No. This is an introductory course, and the only prerequisite is MTH 110.</p>
+    </div>
+    <div class="faq-item">
+        <h3>Do I have to attend anything live?</h3>
+        <p>Yes. Lectures are recorded and posted each week, so you watch them on your own schedule, but the lab meets live on Zoom every Tuesday, 4:00–5:50 PM. The lab exam also takes place during that session.</p>
+    </div>
+    <div class="faq-item">
+        <h3>Can I use AI tools?</h3>
+        <p>Yes, on the programming projects, as a tool and with your transcripts uploaded. Exams are taken without AI.</p>
+    </div>
+    <div class="faq-item">
+        <h3>Do I need to buy a textbook?</h3>
+        <p>No. The main e-textbook is free through the GVSU library, and all the software is free.</p>
+    </div>
+    <div class="faq-item">
+        <h3>I’m an instructor interested in this class. Can I borrow some of its materials?</h3>
+        <p>Yes, you’re welcome to adapt materials from this course. Please email me at talhakhan[at]gvsu.edu, and credit the course when you use them.</p>
+    </div>
+</div>
+
+                </article>
+            </div>
+        </div>
+    </div>
+    <footer class="site-footer">
+        <div class="wrapper">
+            </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const menuIcon = document.querySelector('.site-nav .menu-icon');
+            const siteNav = document.querySelector('.site-nav');
+
+            menuIcon.addEventListener('click', function(e) {
+                e.preventDefault();
+                siteNav.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
